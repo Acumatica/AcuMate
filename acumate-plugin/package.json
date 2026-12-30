@@ -194,7 +194,7 @@
   },
   "dependencies": {
     "find-config": "^1.0.0",
-    "css-select": "^5.1.0",
+    "css-select": "^7.0.0",
     "handlebars": "^4.7.10",
     "htmlparser2": "^9.1.0",
     "jsonic": "^1.0.1",
