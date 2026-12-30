@@ -1,6 +1,6 @@
 import fs from 'fs';
 import path from 'path';
-import { Parser, DomHandler } from 'htmlparser2';
+import { Parser, DomHandler } from '../vendor/html-tools.cjs';
 
 export interface IncludeParameterMetadata {
 	name: string;

@@ -1,8 +1,7 @@
 import fs from "fs";
 import path from "path";
 import ts from "typescript";
-import { DomHandler, Parser } from "htmlparser2";
-import { selectAll } from "css-select";
+import { DomHandler, Parser, selectAll } from "../vendor/html-tools.cjs";
 
 export interface BaseScreenDocument {
 	filePath: string;

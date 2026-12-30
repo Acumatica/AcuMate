@@ -1,5 +1,5 @@
 import vscode from 'vscode';
-import { Parser, DomHandler } from 'htmlparser2';
+import { Parser, DomHandler } from '../vendor/html-tools.cjs';
 
 export interface HtmlAttributeContext {
 	attributeName: string;
