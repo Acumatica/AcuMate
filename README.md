@@ -21,6 +21,8 @@ AcuMate is Acumatica's open-source Visual Studio Code plugin for building Modern
 4. Launch VS Code with the `Run Extension` target or package the extension via `npm run vscode:prepublish` and install the generated `.vsix`.
 5. Run `npm test` to execute the integration suite, or `npm run validate:screens` / `npm run validate:screens:ts` to trigger the HTML and TypeScript validators headlessly.
 
+The `Run Extension` launch target runs the complete build, including the HTML adapter. If launching the extension another way after a clean checkout, run `npm run compile` first; TypeScript compilation alone does not generate the adapter.
+
 ## Repository Structure
 
 ```

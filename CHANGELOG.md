@@ -7,6 +7,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [Unreleased]
 ### Added
 - Draft section for upcoming fixes and features.
+
+### Fixed
+- Build the HTML adapter before launching the extension in the debugger.
   
 ## [1.0.1] - 2026-01-22
 ### Fixed
